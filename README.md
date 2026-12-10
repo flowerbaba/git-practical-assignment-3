@@ -1,4 +1,4 @@
-# Git Practical 3
+# Git Practical 3 - Version Control Demo
 
 A small Python program that greets the user by name.
 It was created to practise Git and GitHub.
