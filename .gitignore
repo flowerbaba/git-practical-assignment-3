@@ -1,0 +1,4 @@
+# Temporary and environment files
+*.tmp
+*.env
+temp/
